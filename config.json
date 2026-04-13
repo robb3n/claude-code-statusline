@@ -1,0 +1,13 @@
+{
+  "lineLayout": "compact",
+  "display": {
+    "showProject": false,
+    "showSessionName": false,
+    "showConfigCounts": false,
+    "sevenDayThreshold": 0,
+    "usageBarEnabled": false
+  },
+  "gitStatus": {
+    "enabled": false
+  }
+}
